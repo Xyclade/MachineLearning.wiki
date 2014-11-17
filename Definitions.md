@@ -12,5 +12,5 @@
 | Prior | - | Base rate information: how often is label a known to happen in relation to label b in the basis | 
 | Regression | - | A measure of the relation between one set of values (for example height and gender) and a numeric output value (for example weight)  |
 | Statistical independence | Independent, stochastically independent | There is no relation between the occurrence of A and the occurrence of B | 
-|Term Document Matrix (TDM) | - | An N x M matrix in which the terms found among all documents define the rows and the documents themselves define the columns | 
+|Term Document Matrix (TDM) | Vector Space Modelling (VSM) | An N x M matrix in which the terms found among all documents define the rows and the documents themselves define the columns | 
 
