@@ -14,5 +14,8 @@
 | Regression | - | A measure of the relation between one set of values (for example height and gender) and a numeric output value (for example weight)  |
 | Spearman's correlation | - | | 
 | Statistical independence | Independent, stochastically independent | There is no relation between the occurrence of A and the occurrence of B | 
+| Supervised Learning | - | Machine learning where there is structured(labeled) input and structured(labeled) output (learning by instruction)|
 |Term Document Matrix (TDM) | - | An N x M matrix in which the terms found among all documents define the rows and the documents themselves define the columns | 
+| Unsupervised learning | - | Method of machine learning that attempts to turn unstructured data into structured (labeled) data (think of clustering) |
 | Vector Space Modelling (VSM) | - | The collective term under which calculating a TDM is covered | 
+
