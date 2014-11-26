@@ -14,6 +14,7 @@
 | Monotonicity / linearity | - |  A strong assumption made by linear regression that changing the input (for example up) will always make the output linearly change (for example go down, but never back up). | 
 | Naive ... | - | Making the assumption of Statistical independence without being certain that it is correct | 
 | Naive Bayes classifier | Simple Bayes, Independence Bayes | A classifying method that does not take into account the relation between individual traits.For example, a fruit may be considered to be an apple if it is red, round, and about 3" in diameter. A naive Bayes classifier considers each of these features to contribute independently to the probability that this fruit is an apple, regardless of the presence or absence of the other features.  |
+| Overfitting | - |  | 
 | Pearson correlation | - | |
 | Predictors | Features | The input of a machine learning algorithm | 
 |R Squared Measure | - |  A measure for comparing your ML Algorithm against a ground truth (for example taking the mean of all values as output). It is limited between 0 and 1, thus multiplying it by 100 gives you a percentage of the performance versus a 'simple mean calculation'. This is done by taking the RMSE for the ML algorithm (x) and the RMSE for the 'simple mean calculation' (y)  and then computing: 1 - (x / y)
