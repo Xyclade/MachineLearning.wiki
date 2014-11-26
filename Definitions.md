@@ -3,6 +3,7 @@
 | Classification | - | A measure of the relation between one set of values (for example height and weight) and a labeling output value (for example gender) |
 | Conditional Probability | - | the likelihood of observing one thing given some other thing that we already know about |
 | Decision boundary | Separating hyperplane | splits data in separate groups (for classification) | 
+|Ground Truth | | A base for which you know its truth, to test your machine learning algorithm against, for example a representative set of emails that are classified ham or spam | 
 | jittering | - | Adding noise to a plot to 'separate out'  the points to reduce the amount of over-plotting |
 | Kernel trick | - | |
 | Median | - | point in the center of the dataset in a distribution | 
